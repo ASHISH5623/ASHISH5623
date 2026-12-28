@@ -1,56 +1,64 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00C9FF&height=190&section=header&text=ASHISH%20SINGH&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Learner%20%7C%20Builder&descSize=17&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,25:171044,60:123B65,100:00D4FF&height=260&section=header&text=ASHISH%20SINGH&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descSize=17&descAlignY=57&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Computer+Science+Engineering+Student;Aspiring+Software+Engineer;Frontend+Developer+in+Progress;Learning+DSA+and+Building+Projects" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=750&lines=Building+digital+experiences+%F0%9F%92%BB;Turning+ideas+into+code+%E2%9A%A1;Learning.+Experimenting.+Creating.;The+best+is+yet+to+be+built." />
 
 <br/>
 
-<a href="https://github.com/ASHISH5623">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<img src="https://img.shields.io/badge/CREATIVE-8A2BE2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/TECH%20ENTHUSIAST-00C9FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/ALWAYS%20BUILDING-FF6B35?style=for-the-badge" />
+
+<br/><br/>
 
 <a href="https://github.com/ASHISH5623?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_Projects-007ACC?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## ⚡ About Me
 
-Computer Science Engineering student passionate about programming, software development and building practical applications.
+```javascript
+const ashish = {
+    name: "Ashish Singh",
+    role: "Computer Science Engineering Student",
+    interests: ["Software Development", "Web Development", "DSA"],
+    languages: ["Java", "Python", "C++", "JavaScript"],
+    mindset: "Learn. Build. Improve. Repeat.",
+    currentlyBuilding: "Projects that solve real problems"
+};
+```
 
-- 💻 Exploring web development.
-- 🚀 Learning Java, Python and Data Structures & Algorithms.
-- 🛠️ Building projects to gain practical experience.
-- 🌱 Always learning and improving.
+I enjoy exploring technology, experimenting with ideas and turning concepts into practical projects. Always curious about what's next.
 
 ---
 
-## 🛠️ Tech Stack
+## 💻 Tech Stack & Tools
 
-**Languages**
+### Programming Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=java,python,cpp,js&theme=dark" />
 </p>
 
-**Frontend**
+### Frontend Development
 
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
 </p>
 
-**Database**
+### Database & Backend
 
 <p>
 <img src="https://skillicons.dev/icons?i=supabase&theme=dark" />
 </p>
 
-**Tools**
+### Development Tools
 
 <p>
 <img src="https://skillicons.dev/icons?i=vscode,git,github,windows&theme=dark" />
@@ -60,17 +68,26 @@ Computer Science Engineering student passionate about programming, software deve
 
 ## 🚀 Featured Projects
 
+<div align="center">
+
+<a href="https://github.com/ASHISH5623/expense-tracker">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ASHISH5623&repo=expense-tracker&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
 ### 💰 Expense Tracker
 
-A simple web application to manage personal income and expenses.
-
-**Technologies:** HTML · CSS · JavaScript
+A web application designed to manage personal income and expenses.
 
 - Track income and expenses.
 - Manage transaction records.
 - Interactive user interface.
+- Built with HTML, CSS and JavaScript.
 
-<a href="https://github.com/ASHISH5623/expense-tracker">View Project →</a>
+**Tech Stack:** HTML · CSS · JavaScript
+
+[Explore Repository →](https://github.com/ASHISH5623/expense-tracker)
 
 ---
 
@@ -100,12 +117,20 @@ A simple web application to manage personal income and expenses.
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
 <div align="center">
 
 <a href="https://github.com/ASHISH5623">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:YOUR_EMAIL@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 </div>
@@ -114,8 +139,10 @@ A simple web application to manage personal income and expenses.
 
 <div align="center">
 
-### ✨ Code. Learn. Build. Repeat.
+### `while(alive) { learn(); build(); repeat(); }`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00C9FF&height=100&section=footer" width="100%" />
+**Turning curiosity into creativity. ☕**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,25:171044,60:123B65,100:00D4FF&height=120&section=footer" width="100%" />
 
 </div>
