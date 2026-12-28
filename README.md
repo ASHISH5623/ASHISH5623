@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,25:171044,60:123B65,100:00D4FF&height=260&section=header&text=ASHISH%20SINGH&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descSize=17&descAlignY=57&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,25:171044,60:123B65,100:00D4FF&height=250&section=header&text=ASHISH%20SINGH&fontSize=68&fontColor=ffffff&fontAlignY=38&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descSize=17&descAlignY=58&animation=fadeIn" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=750&lines=Building+digital+experiences+%F0%9F%92%BB;Turning+ideas+into+code+%E2%9A%A1;Learning.+Experimenting.+Creating.;The+best+is+yet+to+be+built." />
 
@@ -21,7 +21,7 @@
 
 ---
 
-## ⚡ About Me
+## 👨‍💻 About Me
 
 ```javascript
 const ashish = {
@@ -38,27 +38,27 @@ I enjoy exploring technology, experimenting with ideas and turning concepts into
 
 ---
 
-## 💻 Tech Stack & Tools
+## 🛠️ Tech Stack & Tools
 
-### Programming Languages
+**Programming Languages**
 
 <p>
 <img src="https://skillicons.dev/icons?i=java,python,cpp,js&theme=dark" />
 </p>
 
-### Frontend Development
+**Frontend Development**
 
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
 </p>
 
-### Database & Backend
+**Database & Backend**
 
 <p>
 <img src="https://skillicons.dev/icons?i=supabase&theme=dark" />
 </p>
 
-### Development Tools
+**Development Tools**
 
 <p>
 <img src="https://skillicons.dev/icons?i=vscode,git,github,windows&theme=dark" />
@@ -66,28 +66,36 @@ I enjoy exploring technology, experimenting with ideas and turning concepts into
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Project
 
 <div align="center">
 
 <a href="https://github.com/ASHISH5623/expense-tracker">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ASHISH5623&repo=expense-tracker&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=ASHISH5623&repo=expense-tracker&theme=tokyonight&hide_border=true" width="80%" />
+
 </a>
 
 </div>
 
 ### 💰 Expense Tracker
 
-A web application designed to manage personal income and expenses.
+A web application designed to help users manage personal income and expenses.
 
 - Track income and expenses.
 - Manage transaction records.
 - Interactive user interface.
-- Built with HTML, CSS and JavaScript.
+- Database integration using Supabase.
 
-**Tech Stack:** HTML · CSS · JavaScript
+**Tech Stack:** HTML · CSS · JavaScript · Supabase
 
-[Explore Repository →](https://github.com/ASHISH5623/expense-tracker)
+<div align="center">
+
+<a href="https://github.com/ASHISH5623/expense-tracker">
+<img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-238636?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
@@ -95,9 +103,9 @@ A web application designed to manage personal income and expenses.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ASHISH5623&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=ASHISH5623&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ASHISH5623&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ASHISH5623&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 <br/><br/>
 
