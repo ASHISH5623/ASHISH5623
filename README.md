@@ -19,7 +19,13 @@ Currently focused on strengthening my programming fundamentals, learning Data St
 
 I believe in learning by building, understanding concepts deeply and improving through consistent practice.
 
-## Technical Skills
+
+## Technical Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,javascript,html,css,git,github,vscode,supabase" />
+</p>
+
 
 **Programming Languages**
 - Java
