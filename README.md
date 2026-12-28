@@ -22,9 +22,49 @@ I believe in learning by building, understanding concepts deeply and improving t
 
 ## Technical Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,cpp,javascript,html,css,git,github,vscode,supabase" />
-</p>
+
+<h2 align="center">Technologies I Work With</h2>
+
+<table align="center">
+<tr>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=java" width="45"/><br>Java
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=python" width="45"/><br>Python
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=cpp" width="45"/><br>C++
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=javascript" width="45"/><br>JavaScript
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=html" width="45"/><br>HTML
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=css" width="45"/><br>CSS
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=supabase" width="45"/><br>Supabase
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=git" width="45"/><br>Git
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=github" width="45"/><br>GitHub
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=vscode" width="45"/><br>VS Code
+</td>
+<td colspan="2"></td>
+</tr>
+</table>
+
 
 
 **Programming Languages**
