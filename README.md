@@ -1,56 +1,60 @@
-&#x20;\<div align="center">
 
-\<!-- Animated Header -->
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=ASHISH%20SINGH&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Building%20Ideas%20Into%20Code&descAlignY=60&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=200\&section=header\&text=ASHISH%20SINGH\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=Building%20Ideas%20Into%20Code\&descAlignY=60\&descSize=17)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00C9FF&height=190&section=header&text=ASHISH%20SINGH&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Learner%20%7C%20Builder&descSize=17&descAlignY=60" width="100%" />
 
-\<a href="[https://github.com/ASHISH5623](https://github.com/ASHISH5623)">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Computer+Science+Engineering+Student;Aspiring+Software+Engineer;Frontend+Development+Enthusiast;Learning+DSA+%26+Problem+Solving](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=Computer+Science+Engineering+Student;Aspiring+Software+Engineer;Frontend+Development+Enthusiast;Learning+DSA+%26+Problem+Solving)" alt="Typing SVG" />
-\</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Computer+Science+Engineering+Student;Aspiring+Software+Engineer;Frontend+Developer+in+Progress;Learning+DSA+and+Building+Projects" />
 
-\<p>
-&#x20; \<a href="[https://github.com/ASHISH5623](https://github.com/ASHISH5623)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/ASHISH5623?tab=repositories](https://github.com/ASHISH5623?tab=repositories)">
-&#x20;   \<img src="[https://img.shields.io/badge/Repositories-0A66C2?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Repositories-0A66C2?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
+<br/>
 
-\</div>
+<a href="https://github.com/ASHISH5623">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-## 👨‍💻 About Me
+<a href="https://github.com/ASHISH5623?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_Projects-007ACC?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-I'm a Computer Science Engineering student passionate about software development and building practical projects.
-
-- 💻 Interested in Web Development and Software Engineering.
-- 🚀 Exploring programming, problem-solving and DSA.
-- 🌱 Continuously learning and improving my development skills.
-- 🎯 Focused on building projects and growing as a developer.
+</div>
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 👨‍💻 About Me
 
-**Programming Languages**
+Computer Science Engineering student passionate about programming, software development and building practical applications.
 
-\<p> \<img src="[https://skillicons.dev/icons?i=java,python,cpp,js&theme=dark](https://skillicons.dev/icons?i=java,python,cpp,js\&theme=dark)" /> \</p>
+- 💻 Exploring web development.
+- 🚀 Learning Java, Python and Data Structures & Algorithms.
+- 🛠️ Building projects to gain practical experience.
+- 🌱 Always learning and improving.
 
-**Frontend Development**
+---
 
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,js&theme=dark](https://skillicons.dev/icons?i=html,css,js\&theme=dark)" /> \</p>
+## 🛠️ Tech Stack
 
-**Database & Backend**
+**Languages**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=supabase&theme=dark](https://skillicons.dev/icons?i=supabase\&theme=dark)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,cpp,js&theme=dark" />
+</p>
 
-**Developer Tools**
+**Frontend**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=vscode,git,github,windows&theme=dark](https://skillicons.dev/icons?i=vscode,git,github,windows\&theme=dark)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+</p>
 
-**Other Platforms**
+**Database**
 
-\<p> \<a href="[https://leetcode.com/](https://leetcode.com/)">\<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>\</a> \<a href="[https://developer.mozilla.org/](https://developer.mozilla.org/)">\<img src="[https://img.shields.io/badge/MDN_Web_Docs-000000?style=for-the-badge&logo=mdnwebdocs&logoColor=white](https://img.shields.io/badge/MDN_Web_Docs-000000?style=for-the-badge\&logo=mdnwebdocs\&logoColor=white)"/>\</a> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=supabase&theme=dark" />
+</p>
+
+**Tools**
+
+<p>
+<img src="https://skillicons.dev/icons?i=vscode,git,github,windows&theme=dark" />
+</p>
 
 ---
 
@@ -58,62 +62,60 @@ I'm a Computer Science Engineering student passionate about software development
 
 ### 💰 Expense Tracker
 
-A personal expense management application built to track income and expenses through a simple interface.
+A simple web application to manage personal income and expenses.
 
-**Tech Stack:** HTML • CSS • JavaScript
+**Technologies:** HTML · CSS · JavaScript
 
 - Track income and expenses.
 - Manage transaction records.
 - Interactive user interface.
 
-🔗 [View Repository](https://github.com/ASHISH5623/expense-tracker)
+<a href="https://github.com/ASHISH5623/expense-tracker">View Project →</a>
 
 ---
 
 ## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img height="170" src="[https://github-stats-extended.vercel.app/api?username=ASHISH5623&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-stats-extended.vercel.app/api?username=ASHISH5623\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ASHISH5623&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-\<img height="170" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=ASHISH5623&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-stats-extended.vercel.app/api/top-langs/?username=ASHISH5623\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ASHISH5623&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
-\<br/>
+<br/><br/>
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=ASHISH5623&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ASHISH5623\&theme=tokyonight\&hide_border=true)" />
+<img width="70%" src="https://streak-stats.demolab.com?user=ASHISH5623&theme=tokyonight&hide_border=true" />
 
-\</div>
+</div>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=ASHISH5623&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=ASHISH5623\&bg_color=1a1b27\&color=70a5fd\&line=bf91f3\&point=ffffff\&area=true\&hide_border=true)" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ASHISH5623&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
-\</div>
+</div>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/ASHISH5623](https://github.com/ASHISH5623)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<a href="https://github.com/ASHISH5623">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
-
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### ✨ Code. Learn. Build. Repeat.
 
-*Always learning. Always building.*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00C9FF&height=100&section=footer" width="100%" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=100\&section=footer)" width="100%"/>
-
-\</div>
+</div>
