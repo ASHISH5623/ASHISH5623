@@ -103,7 +103,6 @@ A web application designed to help users manage personal income and expenses.
 
 <div align="center">
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=ASHISH5623&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
 <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ASHISH5623&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
