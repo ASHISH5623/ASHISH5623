@@ -148,7 +148,7 @@ A web application designed to help users manage personal income and expenses.
 
 ### `while(alive) { learn(); build(); repeat(); }`
 
-**Turning curiosity into creativity. ☕**
+**Turning curiosity into creativity☕**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,25:171044,60:123B65,100:00D4FF&height=120&section=footer" width="100%" />
 
