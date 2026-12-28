@@ -1,77 +1,132 @@
+
 <h1 align="center">Ashish Singh</h1>
 
-<p align="center"><strong>Computer Science Engineering Student | Aspiring Software Engineer</strong></p>
-
-<p align="center">Bhopal, India</p>
+<h3 align="center">Computer Science Engineering Student | Aspiring Software Engineer</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ASHISH5623&label=Profile%20views&color=0969DA&style=flat-square" alt="Profile views" />
+  Bhopal, India
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ASHISH5623&label=Profile%20Views&color=0969DA&style=flat-square" alt="Profile Views"/>
 </p>
 
 ---
 
-## About
+## About Me
 
-I'm a Computer Science Engineering student interested in software development, problem-solving, and emerging technologies.
+I'm a Computer Science Engineering student passionate about software development, problem-solving, and exploring emerging technologies.
 
-Currently focused on strengthening my programming fundamentals, learning Data Structures and Algorithms, and building practical projects to improve my development skills.
+Currently focused on strengthening my programming fundamentals, developing problem-solving skills through Data Structures and Algorithms, and building practical applications.
 
-I believe in learning by building, understanding concepts deeply, and improving through consistent practice.
+I enjoy learning by building projects, exploring new technologies, and continuously improving my technical skills.
 
-## Technical Skills
+- 🎓 B.Tech in Computer Science Engineering
+- 💻 Interested in Software Engineering and Application Development
+- 🌱 Currently learning Java, DSA, and exploring AI/ML
+- 🎯 Focused on building practical projects and strengthening core CS concepts
 
-### Programming Languages
+## Education
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=1A1A1A)
+**B.Tech – Computer Science & Engineering**
 
-### Web Technologies
+Lakshmi Narain College of Technology Excellence, Bhopal
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=1A1A1A)
+Expected Graduation: 2028
 
-### Tools & Technologies
+---
 
-![Git & GitHub](https://img.shields.io/badge/Git_%26_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=0B1F17)
+## Technologies & Tools
 
-## Projects
+<table align="center">
+<tr>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=java" width="45"/><br>Java
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=python" width="45"/><br>Python
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=cpp" width="45"/><br>C++
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=javascript" width="45"/><br>JavaScript
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=html" width="45"/><br>HTML5
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=css" width="45"/><br>CSS3
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=supabase" width="45"/><br>Supabase
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=git" width="45"/><br>Git
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=github" width="45"/><br>GitHub
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=vscode" width="45"/><br>VS Code
+</td>
+<td colspan="2"></td>
+</tr>
+</table>
+
+---
+
+## Featured Project
 
 ### Expense Tracker
-A web application developed to manage and track personal expenses.
 
-- Frontend developed using HTML, CSS, and JavaScript.
-- Supabase integration for database and backend functionality.
-- Designed to provide a simple interface for managing transactions.
+A web-based application designed to manage and track personal expenses.
 
-**Stack:** HTML · CSS · JavaScript · Supabase
+**Key Features & Implementation**
 
-[Repository](https://github.com/ASHISH5623/expense-tracker)
+- Developed the frontend using HTML, CSS, and JavaScript.
+- Integrated Supabase for database and backend functionality.
+- Implemented expense transaction management.
+- Built a user-friendly interface for tracking expenses.
+
+**Technologies:** HTML | CSS | JavaScript | Supabase
+
+[View Repository](https://github.com/ASHISH5623/expense-tracker)
+
+---
 
 ## Current Focus
 
 - Strengthening Java programming fundamentals.
 - Practicing Data Structures and Algorithms.
+- Improving problem-solving through coding challenges.
 - Exploring Artificial Intelligence and Machine Learning.
 - Building practical web development projects.
 
-## GitHub Activity
+---
+
+## Connect With Me
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ASHISH5623&show_icons=true&hide_border=true&title_color=0969DA&icon_color=0969DA&text_color=57606A&bg_color=00000000" alt="Ashish Singh's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ASHISH5623&layout=compact&hide_border=true&title_color=0969DA&text_color=57606A&bg_color=00000000" alt="Ashish Singh's top languages" />
+  <a href="https://www.linkedin.com/in/ashish-singh-235582319/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:sashish418342@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://github.com/ASHISH5623">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 </p>
-
-## Connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ASHISH5623)
 
 ---
 
 <p align="center">
-  <i>Focused on learning, building, and continuous improvement.</i>
+  <i>Building knowledge through code, one project at a time.</i>
 </p>
